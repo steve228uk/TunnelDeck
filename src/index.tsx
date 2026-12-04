@@ -120,7 +120,7 @@ const Content: VFC<{ serverAPI: ServerAPI }> = ({ serverAPI }) => {
         ))}
 
         <PanelSectionRow>
-          <ButtonItem onClick={() => {
+          <ButtonItem layout="below" onClick={() => {
             Navigation.NavigateToExternalWeb('https://github.com/steve228uk/TunnelDeck#readme');
             Navigation.CloseSideMenus();
           }}>
